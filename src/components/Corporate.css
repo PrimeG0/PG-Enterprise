@@ -1,0 +1,14 @@
+.cv{
+    font-family: Bricolage Grotesque;
+    font-size: 5rem;
+    margin: 3rem;
+}
+.corporate h3{
+    width: 60vw;
+    text-align: center;
+    justify-self: center;
+    margin: 2rem;
+}
+hr{
+    width: 80%;
+}

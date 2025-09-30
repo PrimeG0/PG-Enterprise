@@ -1,0 +1,31 @@
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  cursor: default;
+}
+.imagehome{
+  width: 80%;
+  margin: 20px;
+  border-radius: 40px;
+  opacity: 0;
+  height: auto;
+}
+.ourwork h3{
+  font-size: 4rem;
+  font-family: Bricolage Grotesque;
+  justify-self: center;
+ font-size: 9rem;
+  margin-top: 5%;
+  margin-bottom: 5%;
+  margin-left: 2%;
+  transform: translateX(-20%);
+  opacity: 0;
+  text-align: center;
+}
+iframe{
+  width: 80%;
+  height: 100vh;
+  border-radius: 30px;
+}

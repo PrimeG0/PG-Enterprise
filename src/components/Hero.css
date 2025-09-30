@@ -1,0 +1,85 @@
+.PG{
+    font-size: 12vw;
+    font-family: Bricolage Grotesque;
+    position: relative;
+    top: 5vh;
+    margin: 5vh;
+    color: black;
+}
+.content h2{
+    font-weight: 400;
+    font-family: Bricolage Grotesque;
+    margin: 10px;
+    color: rgb(31, 31, 31);
+    font-size: 2rem;
+}
+.cursor{
+     animation: blink 0.7s infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.txt{
+    opacity: 0%;
+}
+.content{
+    margin-top: -10vh;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.logos {
+  overflow: hidden;
+  padding: 60px 0;
+  background: white;
+  white-space: nowrap;
+  position: relative;
+}
+
+.logos:before,
+.logos:after {
+  position: absolute;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  content: "";
+  z-index: 2;
+}
+
+.logos:before {
+  left: 0;
+  background: linear-gradient(to left, rgba(255, 255, 255, 0), white);
+}
+
+.logos:after {
+  right: 0;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0), white);
+}
+
+.logos:hover .logos-slide {
+  animation-play-state: paused;
+}
+
+.logos-slide {
+  display: inline-block;
+  animation: 35s slide infinite linear;
+}
+
+.logos-slide img {
+  height: 100px;
+  margin: 0 40px;
+}
+* {
+
+  box-sizing: border-box;
+}

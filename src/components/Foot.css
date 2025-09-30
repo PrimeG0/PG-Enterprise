@@ -1,0 +1,16 @@
+.fot{
+    display: flex;
+    font-family: outfit;
+    justify-content: space-between;
+    padding: 10px 80px;
+    background-color: rgb(14, 14, 14);
+    color: white;
+    width: 100%;
+}
+.fot li{
+    list-style: none;
+}
+#l{
+    font-size: 2rem;
+    font-weight: 700;
+}
